@@ -15,3 +15,4 @@ The plan:
   If data is not found - attempt to retrieve the data "instantly"
   Create a way to update the database on a schedule (adding new resources, removing ones that no longer exist)
   
+Resources of immediate interest:  elb, alb, asg, ec2 
